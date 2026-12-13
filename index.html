@@ -1,0 +1,1365 @@
+<!DOCTYPE html>
+<html lang="bn" class="dark scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Engr. Md. Sohel Rana | Managing Director - AdvanTEK Engineering Ltd.</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome 6 Icons CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Google Fonts: Hind Siliguri (Bengali) & Inter (English) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        eng: {
+                            50: '#f0f9ff',
+                            100: '#e0f2fe',
+                            500: '#0284c7',
+                            600: '#0369a1',
+                            700: '#075985',
+                            800: '#0c4a6e',
+                            900: '#082f49',
+                            950: '#031726'
+                        },
+                        accent: {
+                            cyan: '#06b6d4',
+                            emerald: '#10b981',
+                            amber: '#f59e0b',
+                            indigo: '#6366f1',
+                            rose: '#f43f5e'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Hind Siliguri', 'Inter', 'sans-serif'],
+                        mono: ['Fira Code', 'Consolas', 'monospace']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .glow-effect {
+            box-shadow: 0 0 35px -5px rgba(2, 132, 199, 0.35);
+        }
+        .text-gradient {
+            background: linear-gradient(135deg, #38bdf8 0%, #818cf8 40%, #34d399 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .text-gradient-amber {
+            background: linear-gradient(135deg, #fbbf24 0%, #f59e0b 50%, #d97706 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .grid-pattern {
+            background-image: radial-gradient(rgba(56, 189, 248, 0.12) 1px, transparent 1px);
+            background-size: 28px 28px;
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 8px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: #031726;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #1e293b;
+            border-radius: 9999px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+            background: #0284c7;
+        }
+        .hero-slide {
+            transition: opacity 0.8s ease-in-out, transform 0.8s ease-in-out;
+            opacity: 0;
+            transform: scale(1.03);
+            pointer-events: none;
+        }
+        .hero-slide.active {
+            opacity: 1;
+            transform: scale(1);
+            pointer-events: auto;
+        }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-100 font-sans antialiased custom-scrollbar selection:bg-cyan-500 selection:text-white grid-pattern">
+
+    <!-- Main Navigation Header -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-slate-950/90 backdrop-blur-md border-b border-slate-800/80 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <!-- Brand Logo & Information -->
+            <a href="#home" class="flex items-center gap-3 group">
+                <div class="bg-slate-900 border border-slate-800 p-1.5 rounded-xl group-hover:border-cyan-500 transition duration-300">
+                    <img src="https://i.ibb.co.com/kFzpD5F/AdvanTEK-Logo-01.png" 
+                         onerror="this.onerror=null; this.src='https://placehold.co/120x40/082f49/38bdf8?text=AdvanTEK';" 
+                         alt="AdvanTEK Engineering Logo" 
+                         class="h-9 w-auto object-contain">
+                </div>
+                <div class="hidden sm:flex flex-col">
+                    <span class="font-extrabold text-base text-white group-hover:text-cyan-400 transition tracking-wide">Engr. Md. Sohel Rana</span>
+                    <span class="text-[10px] text-cyan-400 font-mono tracking-wider uppercase">MD | AdvanTEK Engineering Ltd.</span>
+                </div>
+            </a>
+
+            <!-- Desktop Navigation Menu -->
+            <nav class="hidden lg:flex items-center space-x-1 text-xs font-bold uppercase tracking-wider">
+                <a href="#home" data-i18n="nav_home" class="px-3 py-2 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800/70 transition">হোম</a>
+                <a href="#about" data-i18n="nav_about" class="px-3 py-2 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800/70 transition">পরিচিতি</a>
+                <a href="#services" data-i18n="nav_services" class="px-3 py-2 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800/70 transition">সার্ভিসসমূহ</a>
+                <a href="#skills" data-i18n="nav_skills" class="px-3 py-2 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800/70 transition">টেক স্কিলস</a>
+                <a href="#projects" data-i18n="nav_projects" class="px-3 py-2 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800/70 transition">প্রজেক্টস</a>
+                <a href="#experience" data-i18n="nav_experience" class="px-3 py-2 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800/70 transition">অভিজ্ঞতা</a>
+                <a href="#contact" data-i18n="nav_contact" class="px-3 py-2 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800/70 transition">যোগাযোগ</a>
+            </nav>
+
+            <!-- Control Actions -->
+            <div class="flex items-center gap-2.5 sm:gap-3">
+                <!-- Quote Estimator Button -->
+                <button onclick="openQuoteModal()" class="px-3 sm:px-3.5 py-2 rounded-xl text-xs font-bold text-amber-300 bg-amber-950/60 hover:bg-amber-900/80 border border-amber-500/40 hover:border-amber-400 transition flex items-center gap-2 shadow-sm shadow-amber-500/20">
+                    <i class="fa-solid fa-calculator text-amber-400"></i>
+                    <span class="hidden sm:inline" data-i18n="nav_quote">কোটেশন ক্যালকুলেটর</span>
+                </button>
+
+                <!-- Language Toggle Button -->
+                <button onclick="toggleLanguage()" id="langToggleBtn" class="px-3 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-xs font-black text-cyan-400 flex items-center gap-1.5 transition">
+                    <i class="fa-solid fa-globe text-emerald-400"></i>
+                    <span id="currentLangLabel">EN</span>
+                </button>
+
+                <!-- Direct WhatsApp / Call CTA -->
+                <a href="https://wa.me/8801325180531" target="_blank" class="hidden sm:inline-flex px-3.5 py-2 rounded-xl text-xs font-bold text-white bg-gradient-to-r from-emerald-600 to-teal-600 hover:opacity-90 shadow-md shadow-emerald-500/20 transition items-center gap-1.5">
+                    <i class="fa-brands fa-whatsapp text-sm"></i>
+                    <span>হোয়াটসঅ্যাপ</span>
+                </a>
+
+                <!-- Mobile Navigation Menu Toggle -->
+                <button id="mobileMenuBtn" class="lg:hidden w-10 h-10 rounded-xl bg-slate-900 border border-slate-800 text-slate-300 hover:text-white flex items-center justify-center">
+                    <i class="fa-solid fa-bars text-lg"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Drawer Navigation -->
+        <div id="mobileMenu" class="hidden lg:hidden bg-slate-950/95 border-b border-slate-800 px-4 py-5 space-y-2">
+            <a href="#home" data-i18n="nav_home" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-lg text-slate-200 hover:bg-slate-900">হোম</a>
+            <a href="#about" data-i18n="nav_about" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-lg text-slate-200 hover:bg-slate-900">পরিচিতি</a>
+            <a href="#services" data-i18n="nav_services" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-lg text-slate-200 hover:bg-slate-900">সার্ভিসসমূহ</a>
+            <a href="#skills" data-i18n="nav_skills" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-lg text-slate-200 hover:bg-slate-900">টেক স্কিলস</a>
+            <a href="#projects" data-i18n="nav_projects" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-lg text-slate-200 hover:bg-slate-900">প্রজেক্টস</a>
+            <a href="#experience" data-i18n="nav_experience" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-lg text-slate-200 hover:bg-slate-900">অভিজ্ঞতা</a>
+            <a href="#contact" data-i18n="nav_contact" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-lg text-slate-200 hover:bg-slate-900">যোগাযোগ</a>
+            <button onclick="openQuoteModal(); toggleMobileMenu();" class="w-full text-left flex items-center gap-2 px-4 py-2.5 rounded-lg text-amber-400 font-bold bg-amber-950/40 border border-amber-500/30">
+                <i class="fa-solid fa-calculator text-amber-400"></i>
+                <span data-i18n="nav_quote">কোটেশন ক্যালকুলেটর</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section with Image Slider Carousel -->
+    <section id="home" class="relative pt-24 pb-16 lg:pt-28 lg:pb-24 overflow-hidden">
+        <!-- Ambient Background Glows -->
+        <div class="absolute top-1/4 left-1/4 -translate-x-1/2 w-[500px] h-[500px] bg-eng-600/15 rounded-full blur-[130px] pointer-events-none"></div>
+        <div class="absolute top-1/3 right-10 w-[450px] h-[450px] bg-amber-500/10 rounded-full blur-[120px] pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+                
+                <!-- Left Column: Biography & Header Content -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left order-2 lg:order-1">
+                    <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-slate-900/90 border border-cyan-500/30 text-xs text-cyan-400 font-bold shadow-inner">
+                        <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-ping"></span>
+                        <span data-i18n="hero_status">Managing Director | AdvanTEK Engineering Ltd.</span>
+                    </div>
+
+                    <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tight leading-tight">
+                        <span data-i18n="hero_name">Engr. Md. Sohel Rana</span> <br>
+                        <span class="text-gradient font-black text-2xl sm:text-3xl lg:text-4xl">Electrical & Electronics Engineer</span>
+                    </h1>
+
+                    <div class="text-base sm:text-lg font-medium text-slate-300 h-10 flex items-center justify-center lg:justify-start">
+                        <span data-i18n="hero_role_label" class="mr-2 text-slate-400">বিশেষজ্ঞতা:</span>
+                        <span id="typewriter" class="text-amber-400 font-mono font-bold border-r-2 border-amber-400 pr-1"></span>
+                    </div>
+
+                    <p data-i18n="hero_bio" class="text-slate-300 text-sm sm:text-base leading-relaxed max-w-2xl mx-auto lg:mx-0">
+                        ১৫+ বছরেরও বেশি অভিজ্ঞতাসম্পন্ন ইলেকট্রিক্যাল ও ইলেকট্রনিক্স ইঞ্জিনিয়ার। ইন্ডাস্ট্রিয়াল অটোমেশন (PLC, VFD, SCADA), পাওয়ার সিস্টেম ডিজাইন, সোলার এনার্জি সিস্টেম, এমবেডেড IoT এবং ইন্ডাস্ট্রিয়াল সেফটি অডিট (Nirapon/RSC/ACCORD) বাস্তবায়নে নিবেদিতপ্রাণ।
+                    </p>
+
+                    <!-- CTA Action Buttons -->
+                    <div class="flex flex-wrap items-center justify-center lg:justify-start gap-3 sm:gap-4 pt-2">
+                        <a href="#services" class="px-6 py-3.5 rounded-xl font-bold text-white bg-gradient-to-r from-eng-600 via-cyan-600 to-emerald-600 hover:opacity-95 shadow-lg shadow-cyan-500/25 transition duration-300 transform hover:-translate-y-0.5 flex items-center gap-2">
+                            <i class="fa-solid fa-cogs"></i>
+                            <span data-i18n="hero_btn_services">সার্ভিসসমূহ দেখুন</span>
+                        </a>
+                        <button onclick="openQuoteModal()" class="px-6 py-3.5 rounded-xl font-bold text-amber-300 bg-amber-950/80 hover:bg-amber-900 border border-amber-500/40 transition duration-300 transform hover:-translate-y-0.5 flex items-center gap-2">
+                            <i class="fa-solid fa-calculator text-amber-400"></i>
+                            <span data-i18n="hero_btn_estimate">প্রজেক্ট বাজেট জানুন</span>
+                        </button>
+                        <a href="#contact" class="px-5 py-3.5 rounded-xl font-bold text-slate-200 bg-slate-900 hover:bg-slate-800 border border-slate-700 hover:border-cyan-500 transition duration-300 transform hover:-translate-y-0.5 flex items-center gap-2">
+                            <i class="fa-solid fa-paper-plane"></i>
+                            <span data-i18n="hero_btn_contact">যোগাযোগ করুন</span>
+                        </a>
+                    </div>
+
+                    <!-- Social Media Links -->
+                    <div class="pt-4 flex items-center justify-center lg:justify-start gap-4">
+                        <span class="text-xs font-semibold text-slate-500 uppercase tracking-wider">Social Connect:</span>
+                        <a href="https://www.linkedin.com/company/advantek-bd/posts/?feedView=all" target="_blank" title="LinkedIn Profile" class="w-10 h-10 rounded-xl bg-slate-900 border border-slate-800 hover:border-cyan-500 text-slate-400 hover:text-cyan-400 flex items-center justify-center transition">
+                            <i class="fa-brands fa-linkedin-in text-base"></i>
+                        </a>
+                        <a href="https://www.facebook.com/sohel.rana.choudhury" target="_blank" title="Facebook Profile" class="w-10 h-10 rounded-xl bg-slate-900 border border-slate-800 hover:border-blue-500 text-slate-400 hover:text-blue-500 flex items-center justify-center transition">
+                            <i class="fa-brands fa-facebook-f text-base"></i>
+                        </a>
+                        <a href="https://www.youtube.com/@advantekbd" target="_blank" title="YouTube Channel" class="w-10 h-10 rounded-xl bg-slate-900 border border-slate-800 hover:border-red-500 text-slate-400 hover:text-red-500 flex items-center justify-center transition">
+                            <i class="fa-brands fa-youtube text-base"></i>
+                        </a>
+                        <a href="mailto:advantekbd@gmail.com" title="Email Direct" class="w-10 h-10 rounded-xl bg-slate-900 border border-slate-800 hover:border-amber-500 text-slate-400 hover:text-amber-400 flex items-center justify-center transition">
+                            <i class="fa-solid fa-envelope text-base"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Column: Interactive Image Slider (6 Project Photos) -->
+                <div class="lg:col-span-5 order-1 lg:order-2 flex justify-center">
+                    <div class="relative w-full max-w-md group">
+                        <!-- Neon Ambient Frame Glow -->
+                        <div class="absolute -inset-1.5 rounded-3xl bg-gradient-to-r from-eng-600 via-amber-500 to-emerald-500 opacity-70 blur-xl group-hover:opacity-100 transition duration-500"></div>
+
+                        <!-- Slider Wrapper Frame -->
+                        <div id="sliderContainer" class="relative w-full aspect-[4/3] rounded-2xl overflow-hidden border-2 border-slate-800 bg-slate-900 shadow-2xl">
+                            
+                            <!-- Slide 1 -->
+                            <div class="hero-slide active absolute inset-0 w-full h-full">
+                                <img src="https://i.ibb.co.com/Y4J1w2XC/IMG-4199.jpg" 
+                                     onerror="this.onerror=null; this.src='https://placehold.co/600x450/082f49/38bdf8?text=AdvanTEK+Field+Work+1';" 
+                                     alt="Engineering Work 1" 
+                                     class="w-full h-full object-cover">
+                                <div class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-slate-950/90 via-slate-950/40 to-transparent p-4">
+                                    <span class="text-xs font-bold text-amber-400 font-mono">Industrial Automation & Testing</span>
+                                </div>
+                            </div>
+
+                            <!-- Slide 2 -->
+                            <div class="hero-slide absolute inset-0 w-full h-full">
+                                <img src="https://i.ibb.co.com/Q7cMVB1M/IMG-6317.jpg" 
+                                     onerror="this.onerror=null; this.src='https://placehold.co/600x450/082f49/10b981?text=AdvanTEK+Field+Work+2';" 
+                                     alt="Engineering Work 2" 
+                                     class="w-full h-full object-cover">
+                                <div class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-slate-950/90 via-slate-950/40 to-transparent p-4">
+                                    <span class="text-xs font-bold text-cyan-400 font-mono">Substation & Power System Lab</span>
+                                </div>
+                            </div>
+
+                            <!-- Slide 3 -->
+                            <div class="hero-slide absolute inset-0 w-full h-full">
+                                <img src="https://i.ibb.co.com/KcjJFTc4/IMG-6320.jpg" 
+                                     onerror="this.onerror=null; this.src='https://placehold.co/600x450/082f49/f59e0b?text=AdvanTEK+Field+Work+3';" 
+                                     alt="Engineering Work 3" 
+                                     class="w-full h-full object-cover">
+                                <div class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-slate-950/90 via-slate-950/40 to-transparent p-4">
+                                    <span class="text-xs font-bold text-emerald-400 font-mono">PLC & VFD Panel Assembly</span>
+                                </div>
+                            </div>
+
+                            <!-- Slide 4 -->
+                            <div class="hero-slide absolute inset-0 w-full h-full">
+                                <img src="https://i.ibb.co.com/mCvYpPWD/IMG-6340.jpg" 
+                                     onerror="this.onerror=null; this.src='https://placehold.co/600x450/082f49/6366f1?text=AdvanTEK+Field+Work+4';" 
+                                     alt="Engineering Work 4" 
+                                     class="w-full h-full object-cover">
+                                <div class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-slate-950/90 via-slate-950/40 to-transparent p-4">
+                                    <span class="text-xs font-bold text-indigo-400 font-mono">Solar PV & Renewable Installation</span>
+                                </div>
+                            </div>
+
+                            <!-- Slide 5 -->
+                            <div class="hero-slide absolute inset-0 w-full h-full">
+                                <img src="https://i.ibb.co.com/C5ZkYRnS/IMG-7245.jpg" 
+                                     onerror="this.onerror=null; this.src='https://placehold.co/600x450/082f49/ec4899?text=AdvanTEK+Field+Work+5';" 
+                                     alt="Engineering Work 5" 
+                                     class="w-full h-full object-cover">
+                                <div class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-slate-950/90 via-slate-950/40 to-transparent p-4">
+                                    <span class="text-xs font-bold text-rose-400 font-mono">Embedded Circuit & Microcontrollers</span>
+                                </div>
+                            </div>
+
+                            <!-- Slide 6 -->
+                            <div class="hero-slide absolute inset-0 w-full h-full">
+                                <img src="https://i.ibb.co.com/tTLms3HH/IMG-20251127-204028772-HDR.jpg" 
+                                     onerror="this.onerror=null; this.src='https://placehold.co/600x450/082f49/0284c7?text=AdvanTEK+Field+Work+6';" 
+                                     alt="Engineering Work 6" 
+                                     class="w-full h-full object-cover">
+                                <div class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-slate-950/90 via-slate-950/40 to-transparent p-4">
+                                    <span class="text-xs font-bold text-sky-400 font-mono">Technical Audit & SLD Inspection</span>
+                                </div>
+                            </div>
+
+                            <!-- Slider Controls (Next / Prev Arrows) -->
+                            <button onclick="prevSlide()" class="absolute left-3 top-1/2 -translate-y-1/2 w-9 h-9 rounded-full bg-slate-950/70 text-white hover:bg-cyan-600 flex items-center justify-center transition border border-slate-700">
+                                <i class="fa-solid fa-chevron-left text-xs"></i>
+                            </button>
+                            <button onclick="nextSlide()" class="absolute right-3 top-1/2 -translate-y-1/2 w-9 h-9 rounded-full bg-slate-950/70 text-white hover:bg-cyan-600 flex items-center justify-center transition border border-slate-700">
+                                <i class="fa-solid fa-chevron-right text-xs"></i>
+                            </button>
+
+                            <!-- Pagination Dots -->
+                            <div id="sliderDots" class="absolute bottom-3 right-4 flex gap-1.5 z-20"></div>
+                        </div>
+
+                        <!-- Floating Stat Badge 1 -->
+                        <div class="absolute -bottom-5 -left-4 bg-slate-900/95 backdrop-blur-md border border-slate-800 p-3.5 rounded-2xl shadow-2xl flex items-center gap-3">
+                            <div class="w-11 h-11 rounded-xl bg-amber-500/10 text-amber-400 flex items-center justify-center text-xl font-extrabold">
+                                15+
+                            </div>
+                            <div>
+                                <h4 class="text-xs font-bold text-white">বছরের অভিজ্ঞতা</h4>
+                                <p class="text-[10px] text-slate-400">Power, PLC & Industrial</p>
+                            </div>
+                        </div>
+
+                        <!-- Floating Stat Badge 2 -->
+                        <div class="absolute -top-4 -right-4 bg-slate-900/95 backdrop-blur-md border border-slate-800 p-3 rounded-2xl shadow-2xl flex items-center gap-2">
+                            <div class="w-8 h-8 rounded-lg bg-emerald-500/10 text-emerald-400 flex items-center justify-center text-xs font-bold">
+                                <i class="fa-solid fa-graduation-cap"></i>
+                            </div>
+                            <span class="text-xs font-bold text-emerald-300">CGPA 3.79 (EEE)</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- About & Career Summary Section -->
+    <section id="about" class="py-20 bg-slate-900/40 border-y border-slate-800/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 data-i18n="about_title" class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">ক্যারিয়ার সামারি ও প্রাতিষ্ঠানিক ভিশন</h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-eng-500 via-amber-400 to-emerald-400 mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+                
+                <!-- Leadership Bio Card -->
+                <div class="lg:col-span-7 bg-slate-900 border border-slate-800 p-6 sm:p-8 rounded-3xl space-y-6 shadow-xl relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-36 h-36 bg-amber-500/5 rounded-bl-full pointer-events-none"></div>
+
+                    <div class="flex items-center gap-4">
+                        <img src="https://i.ibb.co.com/kFzpD5F/AdvanTEK-Logo-01.png" alt="AdvanTEK Logo" class="h-10 w-auto">
+                        <div>
+                            <h3 class="text-xl font-extrabold text-white">AdvanTEK Engineering Ltd.</h3>
+                            <p class="text-xs text-amber-400 font-mono">Managing Director Leadership</p>
+                        </div>
+                    </div>
+
+                    <p data-i18n="about_desc" class="text-slate-300 leading-relaxed text-sm sm:text-base">
+                        বাংলাদেশ প্রকৌশল জগতে AdvanTEK Engineering Ltd.-এর ব্যবস্থাপনা পরিচালক হিসেবে আমি সর্বোচ্চ মানসম্পন্ন ইন্ডাস্ট্রিয়াল অটোমেশন, ইলেকট্রিক্যাল সাবস্টেশন ডিজাইন, স্মার্ট গ্রিড ও সোলার সলিউশন এবং ইন্ডাস্ট্রিয়াল সেফটি প্রটোকল (Nirapon/RSC/ACCORD) নিশ্চিতে কাজ করছি। প্রতিষ্ঠানটির Vision, Mission ও Long-term Business Expansion পরিচালনার পাশাপাশি দক্ষ মানবসম্পদ তৈরি এবং কোয়ালিটি ইঞ্জিনিয়ারিং সার্ভিস প্রদান করাই আমার মূল উদ্দেশ্য।
+                    </p>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5 pt-2">
+                        <div class="bg-slate-950/70 border border-slate-800 p-3.5 rounded-xl">
+                            <i class="fa-solid fa-industry text-amber-400 mb-1.5 text-lg"></i>
+                            <h5 class="text-xs font-bold text-white">ইন্ডাস্ট্রিয়াল প্রজেক্ট</h5>
+                            <p class="text-[10px] text-slate-400">PLC, VFD, HMI & SCADA</p>
+                        </div>
+                        <div class="bg-slate-950/70 border border-slate-800 p-3.5 rounded-xl">
+                            <i class="fa-solid fa-solar-panel text-emerald-400 mb-1.5 text-lg"></i>
+                            <h5 class="text-xs font-bold text-white">রিনিউয়েবল এনার্জি</h5>
+                            <p class="text-[10px] text-slate-400">On-Grid/Off-Grid Solar</p>
+                        </div>
+                        <div class="bg-slate-950/70 border border-slate-800 p-3.5 rounded-xl">
+                            <i class="fa-solid fa-shield-halved text-cyan-400 mb-1.5 text-lg"></i>
+                            <h5 class="text-xs font-bold text-white">টেকনিক্যাল অডিট</h5>
+                            <p class="text-[10px] text-slate-400">Nirapon / RSC Compliance</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Metrics & Academic Credentials Badge -->
+                <div class="lg:col-span-5 space-y-4">
+                    <!-- Academic Degree Highlight -->
+                    <div class="bg-gradient-to-br from-slate-900 to-slate-950 border border-slate-800 p-6 rounded-2xl relative">
+                        <span class="text-[10px] font-mono font-bold text-cyan-400 uppercase tracking-wider block mb-1">Education Qualification</span>
+                        <h4 class="text-xl font-bold text-white">B.Sc. in Electrical & Electronic Engineering</h4>
+                        <p class="text-sm font-semibold text-slate-300 mt-1">Manarat International University</p>
+                        <div class="mt-4 flex items-center justify-between border-t border-slate-800 pt-3">
+                            <span class="text-xs text-slate-400">CGPA: <strong class="text-amber-400 text-base">3.79</strong></span>
+                            <span class="text-xs text-slate-400">Major: <strong class="text-emerald-400">Electrical Engineering</strong></span>
+                        </div>
+                    </div>
+
+                    <!-- Company Stats Cards Grid -->
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="bg-slate-900 border border-slate-800 p-5 rounded-2xl text-center hover:border-amber-500/50 transition">
+                            <div class="text-3xl font-black text-amber-400 mb-1">500+</div>
+                            <div class="text-[11px] text-slate-400 font-semibold uppercase tracking-wider">ইন্ডাস্ট্রিয়াল ক্লায়েন্ট</div>
+                        </div>
+                        <div class="bg-slate-900 border border-slate-800 p-5 rounded-2xl text-center hover:border-emerald-500/50 transition">
+                            <div class="text-3xl font-black text-emerald-400 mb-1">100%</div>
+                            <div class="text-[11px] text-slate-400 font-semibold uppercase tracking-wider">সেফটি কমপ্লায়েন্স</div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Offered Section (12 Detailed Engineering & Automation Services) -->
+    <section id="services" class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 data-i18n="services_title" class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">প্রদেয় প্রকৌশল ও অটোমেশন সার্ভিসসমূহ</h2>
+                <p class="text-slate-400 text-sm mt-3">AdvanTEK Engineering Ltd. ও ফ্রিল্যান্সিং ইঞ্জিনিয়ারিং সেবাসমূহ</p>
+                <div class="w-24 h-1 bg-gradient-to-r from-eng-500 via-amber-400 to-emerald-400 mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <!-- 12 Engineering Services Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                
+                <!-- Service 1 -->
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-2xl hover:border-cyan-500/60 transition duration-300 group">
+                    <div class="w-12 h-12 rounded-xl bg-cyan-500/10 text-cyan-400 flex items-center justify-center text-xl mb-4 group-hover:scale-110 transition">
+                        <i class="fa-solid fa-microchip"></i>
+                    </div>
+                    <h3 class="text-base font-bold text-white mb-2">1. Custom Circuit & PCB Layout Design</h3>
+                    <p class="text-xs text-slate-400 leading-relaxed">
+                        Altium Designer & KiCAD ব্যবহার করে ইন্ডাস্ট্রিয়াল গ্রেড কাস্টম সার্কিট ডিজাইন, সিমুলেশন ও সিঙ্গেল/মাল্টি-লেয়ার PCB মেকিং।
+                    </p>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-2xl hover:border-amber-500/60 transition duration-300 group">
+                    <div class="w-12 h-12 rounded-xl bg-amber-500/10 text-amber-400 flex items-center justify-center text-xl mb-4 group-hover:scale-110 transition">
+                        <i class="fa-solid fa-chart-line"></i>
+                    </div>
+                    <h3 class="text-base font-bold text-white mb-2">2. MATLAB/Simulink Modeling & Simulation</h3>
+                    <p class="text-xs text-slate-400 leading-relaxed">
+                        পাওয়ার সিস্টেম, কন্ট্রোল মেকানিজম, মোটর ড্রাইভস এবং সোলার এনার্জির গাণিতিক মডেলিং ও সিমুলেশন এনালিসিস।
+                    </p>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-2xl hover:border-emerald-500/60 transition duration-300 group">
+                    <div class="w-12 h-12 rounded-xl bg-emerald-500/10 text-emerald-400 flex items-center justify-center text-xl mb-4 group-hover:scale-110 transition">
+                        <i class="fa-solid fa-wifi"></i>
+                    </div>
+                    <h3 class="text-base font-bold text-white mb-2">3. Arduino/ESP32 Firmware Programming & IoT</h3>
+                    <p class="text-xs text-slate-400 leading-relaxed">
+                        C/C++ ভাষায় এমবেডেড ফার্মওয়্যার কোডিং, সেন্সর ইন্টিগ্রেশন, Wi-Fi/GSM কন্ট্রোল ও ক্লাউড আইওটি ডেটা সলিউশন।
+                    </p>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-2xl hover:border-indigo-500/60 transition duration-300 group">
+                    <div class="w-12 h-12 rounded-xl bg-indigo-500/10 text-indigo-400 flex items-center justify-center text-xl mb-4 group-hover:scale-110 transition">
+                        <i class="fa-solid fa-diagram-project"></i>
+                    </div>
+                    <h3 class="text-base font-bold text-white mb-2">4. Single Line Diagram (SLD) & AutoCAD Layout</h3>
+                    <p class="text-xs text-slate-400 leading-relaxed">
+                        ফ্যাক্টরি, সাবস্টেশন ও বিল্ডিংয়ের স্ট্যান্ডার্ড ইলেকট্রিক্যাল সিঙ্গেল লাইন ডায়াগ্রাম এবং পাওয়ার ডিস্ট্রিবিউশন প্ল্যান।
+                    </p>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-2xl hover:border-rose-500/60 transition duration-300 group">
+                    <div class="w-12 h-12 rounded-xl bg-rose-500/10 text-rose-400 flex items-center justify-center text-xl mb-4 group-hover:scale-110 transition">
+                        <i class="fa-solid fa-calculator"></i>
+                    </div>
+                    <h3 class="text-base font-bold text-white mb-2">5. Electrical Cost Estimation & Load Calculation</h3>
+                    <p class="text-xs text-slate-400 leading-relaxed">
+                        ইন্ডাস্ট্রি ও কমার্শিয়াল প্রজেক্টের লোড ক্যালকুলেশন, ক্যাবল সাইজিং, থার্মাল প্রোটেকশন ও বাজেট এস্টিমেশন।
+                    </p>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-2xl hover:border-sky-500/60 transition duration-300 group">
+                    <div class="w-12 h-12 rounded-xl bg-sky-500/10 text-sky-400 flex items-center justify-center text-xl mb-4 group-hover:scale-110 transition">
+                        <i class="fa-solid fa-sliders"></i>
+                    </div>
+                    <h3 class="text-base font-bold text-white mb-2">6. Advanced Industrial Controlling (RLC, MCC, VFD)</h3>
+                    <p class="text-xs text-slate-400 leading-relaxed">
+                        রিলে লজিক কন্ট্রোল (RLC), মোটর কন্ট্রোল সেন্টার (MCC) ডিজাইন এবং ভ্যারিয়েবল ফ্রিকোয়েন্সি ড্রাইভ (VFD) টিউনিং।
+                    </p>
+                </div>
+
+                <!-- Service 7 -->
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-2xl hover:border-amber-400/60 transition duration-300 group">
+                    <div class="w-12 h-12 rounded-xl bg-amber-400/10 text-amber-300 flex items-center justify-center text-xl mb-4 group-hover:scale-110 transition">
+                        <i class="fa-solid fa-robot"></i>
+                    </div>
+                    <h3 class="text-base font-bold text-white mb-2">7. Industrial Automation (PLC, VFD, HMI, SCADA)</h3>
+                    <p class="text-xs text-slate-400 leading-relaxed">
+                        Siemens, Delta, Mitsubishi PLC প্রোগ্রামিং, HMI ডিসপ্লে স্ক্রিন এবং SCADA মনিটরিং সিস্টেম ডেলপয়মেন্ট।
+                    </p>
+                </div>
+
+                <!-- Service 8 -->
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-2xl hover:border-purple-500/60 transition duration-300 group">
+                    <div class="w-12 h-12 rounded-xl bg-purple-500/10 text-purple-400 flex items-center justify-center text-xl mb-4 group-hover:scale-110 transition">
+                        <i class="fa-solid fa-network-wired"></i>
+                    </div>
+                    <h3 class="text-base font-bold text-white mb-2">8. Advance Instrumentation Process Protocols</h3>
+                    <p class="text-xs text-slate-400 leading-relaxed">
+                        ইন্ডাস্ট্রিয়াল প্রসেস ইনস্ট্রুমেন্টেশন, Modbus RTU/TCP, Profibus ও HART কমার্শিয়াল কমিউনিকেশন প্রটোকল।
+                    </p>
+                </div>
+
+                <!-- Service 9 -->
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-2xl hover:border-emerald-400/60 transition duration-300 group">
+                    <div class="w-12 h-12 rounded-xl bg-emerald-400/10 text-emerald-300 flex items-center justify-center text-xl mb-4 group-hover:scale-110 transition">
+                        <i class="fa-solid fa-sun"></i>
+                    </div>
+                    <h3 class="text-base font-bold text-white mb-2">9. Solar System Design (On Grid, Off Grid & Hybrid)</h3>
+                    <p class="text-xs text-slate-400 leading-relaxed">
+                        রেসিডেন্সিয়াল ও ইন্ডাস্ট্রিয়াল সোলার পিভি সিস্টেম ডিজাইন, ইনভার্টার সিলেকশন ও ব্যাটারি ব্যাকআপ কনফিগারেশন।
+                    </p>
+                </div>
+
+                <!-- Service 10 -->
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-2xl hover:border-teal-500/60 transition duration-300 group">
+                    <div class="w-12 h-12 rounded-xl bg-teal-500/10 text-teal-400 flex items-center justify-center text-xl mb-4 group-hover:scale-110 transition">
+                        <i class="fa-solid fa-bolt"></i>
+                    </div>
+                    <h3 class="text-base font-bold text-white mb-2">10. Professional Substation Design & Calculation</h3>
+                    <p class="text-xs text-slate-400 leading-relaxed">
+                        11kV/33kV সাবস্টেশন ডিজাইন, ট্রান্সফরমার ক্যালিব্রেশন, HT/LT সুইচগিয়ার সিলেকশন ও প্রটেকশন রিলে সেটিংস।
+                    </p>
+                </div>
+
+                <!-- Service 11 -->
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-2xl hover:border-blue-500/60 transition duration-300 group">
+                    <div class="w-12 h-12 rounded-xl bg-blue-500/10 text-blue-400 flex items-center justify-center text-xl mb-4 group-hover:scale-110 transition">
+                        <i class="fa-solid fa-compass-drafting"></i>
+                    </div>
+                    <h3 class="text-base font-bold text-white mb-2">11. Electrical AutoCAD 2D & 3D Industrial Design</h3>
+                    <p class="text-xs text-slate-400 leading-relaxed">
+                        অটোক্যাড ইলেকট্রিক্যাল ট্র্যাকিং, কেবল ট্রে লেআউট, লাইটিং ও পাওয়ার সকেট ডিস্ট্রিবিউশন প্ল্যান ৩ডি ড্রাফটিং।
+                    </p>
+                </div>
+
+                <!-- Service 12 -->
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-2xl hover:border-red-500/60 transition duration-300 group">
+                    <div class="w-12 h-12 rounded-xl bg-red-500/10 text-red-400 flex items-center justify-center text-xl mb-4 group-hover:scale-110 transition">
+                        <i class="fa-solid fa-clipboard-check"></i>
+                    </div>
+                    <h3 class="text-base font-bold text-white mb-2">12. Nirapon/RSC/ACCORD Technical Audit</h3>
+                    <p class="text-xs text-slate-400 leading-relaxed">
+                        পোশাক ও শিল্প প্রতিষ্ঠানের ইলেকট্রিক্যাল সেফটি অডিট, থার্মাল ইমেজ এনালিসিস, আর্থিং রেসিস্ট্যান্স ও সার্টিফিকেট প্রস্তুত।
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Technical Skills Matrix Section -->
+    <section id="skills" class="py-20 bg-slate-900/40 border-y border-slate-800/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 data-i18n="skills_title" class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">প্রকৌশলগত দক্ষতাসমূহ (Technical Core Skills)</h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-eng-500 via-amber-400 to-emerald-400 mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                
+                <!-- Category 1: Software & Simulation -->
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-2xl">
+                    <div class="flex items-center gap-3 mb-4 pb-3 border-b border-slate-800">
+                        <div class="w-10 h-10 rounded-lg bg-cyan-500/10 text-cyan-400 flex items-center justify-center">
+                            <i class="fa-solid fa-laptop-code text-lg"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-sm font-bold text-white">সিমুলেশন ও ক্যাড</h4>
+                            <span class="text-[10px] text-slate-400 font-mono">Software Tools</span>
+                        </div>
+                    </div>
+                    <ul class="space-y-2 text-xs text-slate-300">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-cyan-400"></i> MATLAB / Simulink</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-cyan-400"></i> AutoCAD Electrical</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-cyan-400"></i> SolidWorks Electrical</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-cyan-400"></i> Proteus Design Suite</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-cyan-400"></i> Multisim / Altium PCB</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-cyan-400"></i> ETAP & PSIM Simulation</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-cyan-400"></i> LabVIEW Systems</li>
+                    </ul>
+                </div>
+
+                <!-- Category 2: Hardware & Microcontrollers -->
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-2xl">
+                    <div class="flex items-center gap-3 mb-4 pb-3 border-b border-slate-800">
+                        <div class="w-10 h-10 rounded-lg bg-amber-500/10 text-amber-400 flex items-center justify-center">
+                            <i class="fa-solid fa-microchip text-lg"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-sm font-bold text-white">হার্ডওয়্যার ও এমবেডেড</h4>
+                            <span class="text-[10px] text-slate-400 font-mono">Microcontrollers</span>
+                        </div>
+                    </div>
+                    <ul class="space-y-2 text-xs text-slate-300">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-amber-400"></i> Arduino & ESP32 / ESP8266</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-amber-400"></i> STM32 & PIC Controllers</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-amber-400"></i> Raspberry Pi Architecture</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-amber-400"></i> Circuit Troubleshooting</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-amber-400"></i> PCB Fabrication & Soldering</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-amber-400"></i> Oscilloscope & Signal Gen</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-amber-400"></i> Precision Digital Multimeter</li>
+                    </ul>
+                </div>
+
+                <!-- Category 3: Programming Languages -->
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-2xl">
+                    <div class="flex items-center gap-3 mb-4 pb-3 border-b border-slate-800">
+                        <div class="w-10 h-10 rounded-lg bg-emerald-500/10 text-emerald-400 flex items-center justify-center">
+                            <i class="fa-solid fa-code text-lg"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-sm font-bold text-white">প্রোগ্রামিং & লজিক</h4>
+                            <span class="text-[10px] text-slate-400 font-mono">Embedded Languages</span>
+                        </div>
+                    </div>
+                    <ul class="space-y-2 text-xs text-slate-300">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-400"></i> C / C++ (Embedded Systems)</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-400"></i> Python (Data & ML Basics)</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-400"></i> VHDL / Verilog (FPGA)</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-400"></i> Ladder Logic (PLC Coding)</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-400"></i> Function Block Diagram (FBD)</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-400"></i> Structured Text (ST)</li>
+                    </ul>
+                </div>
+
+                <!-- Category 4: Industrial & Power Systems -->
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-2xl">
+                    <div class="flex items-center gap-3 mb-4 pb-3 border-b border-slate-800">
+                        <div class="w-10 h-10 rounded-lg bg-indigo-500/10 text-indigo-400 flex items-center justify-center">
+                            <i class="fa-solid fa-industry text-lg"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-sm font-bold text-white">ইন্ডাস্ট্রিয়াল & পাওয়ার</h4>
+                            <span class="text-[10px] text-slate-400 font-mono">Power & Field Systems</span>
+                        </div>
+                    </div>
+                    <ul class="space-y-2 text-xs text-slate-300">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-indigo-400"></i> PLC & SCADA Systems</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-indigo-400"></i> VFD, Stepper & Servo Motors</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-indigo-400"></i> Solar PV Renewable Energy</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-indigo-400"></i> Single Line Diagram (SLD)</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-indigo-400"></i> Power Distribution Layout</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-indigo-400"></i> Substation Basics & Protection</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-indigo-400"></i> Electrical Safety Standards</li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Projects Portfolio Gallery -->
+    <section id="projects" class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <h2 data-i18n="projects_title" class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">সফল ইঞ্জিনিয়ারিং প্রজেক্ট পোর্টফোলিও</h2>
+                <p class="text-slate-400 text-sm mt-3">শিল্প ও প্রাতিষ্ঠানিক প্রজেক্টের সংক্ষিপ্ত আলোকপাত</p>
+                <div class="w-24 h-1 bg-gradient-to-r from-eng-500 via-amber-400 to-emerald-400 mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <!-- Project Category Filter Buttons -->
+            <div class="flex flex-wrap justify-center gap-2 mb-10">
+                <button onclick="filterProjects('all')" class="proj-filter-btn active px-4 py-2 rounded-xl text-xs font-bold bg-cyan-500 text-slate-950 transition">সব প্রজেক্ট</button>
+                <button onclick="filterProjects('automation')" class="proj-filter-btn px-4 py-2 rounded-xl text-xs font-bold bg-slate-900 border border-slate-800 text-slate-300 hover:text-cyan-400 transition">PLC & অটোমেশন</button>
+                <button onclick="filterProjects('power')" class="proj-filter-btn px-4 py-2 rounded-xl text-xs font-bold bg-slate-900 border border-slate-800 text-slate-300 hover:text-cyan-400 transition">পাওয়ার & সাবস্টেশন</button>
+                <button onclick="filterProjects('solar')" class="proj-filter-btn px-4 py-2 rounded-xl text-xs font-bold bg-slate-900 border border-slate-800 text-slate-300 hover:text-cyan-400 transition">সোলার সিস্টেম</button>
+                <button onclick="filterProjects('embedded')" class="proj-filter-btn px-4 py-2 rounded-xl text-xs font-bold bg-slate-900 border border-slate-800 text-slate-300 hover:text-cyan-400 transition">এমবেডেড IoT</button>
+            </div>
+
+            <!-- Projects Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                
+                <!-- Project Card 1: Industrial Automation PLC -->
+                <div class="proj-item automation bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden group hover:border-amber-500/60 transition duration-300 shadow-xl">
+                    <div class="relative h-48 bg-slate-800 overflow-hidden">
+                        <img src="https://i.ibb.co.com/KcjJFTc4/IMG-6320.jpg" onerror="this.onerror=null; this.src='https://placehold.co/600x400/082f49/f59e0b?text=PLC+SCADA+Automation';" alt="PLC Automation" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <div class="absolute inset-0 bg-slate-950/75 opacity-0 group-hover:opacity-100 flex items-center justify-center transition gap-3">
+                            <button onclick="openProjectDetails('Advanced PLC & SCADA Automation', 'Industrial Work', 'Siemens S7-1200 PLC, WinCC SCADA, Delta VFD', 'টেক্সটাইল মিলের স্বয়ংক্রিয় সুতা প্রসেসিং লাইন অটোমেশন, সিকোয়েন্সিয়াল মোটর কন্ট্রোল এবং রিয়েল-টাইম SCADA ডেটা স্পেকশন।')" class="px-4 py-2 bg-amber-500 text-slate-950 text-xs font-bold rounded-lg flex items-center gap-2">
+                                <i class="fa-solid fa-circle-info"></i> বিস্তারিত দেখুন
+                            </button>
+                        </div>
+                    </div>
+                    <div class="p-5">
+                        <span class="text-[10px] font-mono font-bold text-amber-400 uppercase tracking-wider">Industrial Work</span>
+                        <h4 class="text-lg font-bold text-white mt-1">Industrial SCADA & PLC Line Control</h4>
+                        <p class="text-xs text-slate-400 mt-2">Siemens PLC, VFD, HMI Interfacing</p>
+                    </div>
+                </div>
+
+                <!-- Project Card 2: Substation Automation -->
+                <div class="proj-item power bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden group hover:border-cyan-500/60 transition duration-300 shadow-xl">
+                    <div class="relative h-48 bg-slate-800 overflow-hidden">
+                        <img src="https://i.ibb.co.com/Q7cMVB1M/IMG-6317.jpg" onerror="this.onerror=null; this.src='https://placehold.co/600x400/082f49/38bdf8?text=Substation+Automation';" alt="Substation Automation" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <div class="absolute inset-0 bg-slate-950/75 opacity-0 group-hover:opacity-100 flex items-center justify-center transition gap-3">
+                            <button onclick="openProjectDetails('11kV/33kV Substation Protection & SLD', 'Industrial Power', 'ETAP, AutoCAD Electrical, HT Breaker', 'ফ্যাক্টরি প্রাঙ্গণে ১১কেভি সাবস্টেশন ডিজাইন, অটোমেটিক পিএফআই প্যানেল সামঞ্জস্যকরণ এবং ট্রিপ রিলেই প্রটেকশন টিউনিং।')" class="px-4 py-2 bg-cyan-500 text-slate-950 text-xs font-bold rounded-lg flex items-center gap-2">
+                                <i class="fa-solid fa-circle-info"></i> বিস্তারিত দেখুন
+                            </button>
+                        </div>
+                    </div>
+                    <div class="p-5">
+                        <span class="text-[10px] font-mono font-bold text-cyan-400 uppercase tracking-wider">Industrial Power</span>
+                        <h4 class="text-lg font-bold text-white mt-1">33/11kV Substation Layout & Protection</h4>
+                        <p class="text-xs text-slate-400 mt-2">Power Distribution SLD & Relay Settings</p>
+                    </div>
+                </div>
+
+                <!-- Project Card 3: Solar PV Hybrid System -->
+                <div class="proj-item solar bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden group hover:border-emerald-500/60 transition duration-300 shadow-xl">
+                    <div class="relative h-48 bg-slate-800 overflow-hidden">
+                        <img src="https://i.ibb.co.com/mCvYpPWD/IMG-6340.jpg" onerror="this.onerror=null; this.src='https://placehold.co/600x400/082f49/10b981?text=Solar+PV+Project';" alt="Solar PV Project" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <div class="absolute inset-0 bg-slate-950/75 opacity-0 group-hover:opacity-100 flex items-center justify-center transition gap-3">
+                            <button onclick="openProjectDetails('100kW Industrial Rooftop Solar PV', 'Renewable Energy', 'PVSyst, Solar Inverter, Net Metering', 'কমার্শিয়াল শেডের ছাদে ১০০ কিলোওয়াট অন-গ্রিড সোলার সিস্টেম ডিজাইন, পে-ব্যাক পিরিয়ড এস্টিমেশন এবং গ্রিড নিট-মিটারিং ইন্টিগ্রেশন।')" class="px-4 py-2 bg-emerald-500 text-slate-950 text-xs font-bold rounded-lg flex items-center gap-2">
+                                <i class="fa-solid fa-circle-info"></i> বিস্তারিত দেখুন
+                            </button>
+                        </div>
+                    </div>
+                    <div class="p-5">
+                        <span class="text-[10px] font-mono font-bold text-emerald-400 uppercase tracking-wider">Renewable Energy</span>
+                        <h4 class="text-lg font-bold text-white mt-1">Commercial Rooftop Solar PV Design</h4>
+                        <p class="text-xs text-slate-400 mt-2">On-Grid System & Net Metering</p>
+                    </div>
+                </div>
+
+                <!-- Project Card 4: IoT Smart Metering -->
+                <div class="proj-item embedded bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden group hover:border-rose-500/60 transition duration-300 shadow-xl">
+                    <div class="relative h-48 bg-slate-800 overflow-hidden">
+                        <img src="https://i.ibb.co.com/C5ZkYRnS/IMG-7245.jpg" onerror="this.onerror=null; this.src='https://placehold.co/600x400/082f49/f43f5e?text=IoT+Smart+Meter';" alt="IoT Project" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <div class="absolute inset-0 bg-slate-950/75 opacity-0 group-hover:opacity-100 flex items-center justify-center transition gap-3">
+                            <button onclick="openProjectDetails('Smart Grid IoT Energy Meter', 'Embedded R&D', 'ESP32, Current Sensor CT, Blynk IoT', 'ওয়াইফাই ভিত্তিক রিয়েল-টাইম পাওয়ার কনসামপশন মনিটরিং ডিভাইস যা মোবাইলে সরাসরি লোড কারেন্ট ও ভোল্টেজ ডেটা পাঠায়।')" class="px-4 py-2 bg-rose-500 text-white text-xs font-bold rounded-lg flex items-center gap-2">
+                                <i class="fa-solid fa-circle-info"></i> বিস্তারিত দেখুন
+                            </button>
+                        </div>
+                    </div>
+                    <div class="p-5">
+                        <span class="text-[10px] font-mono font-bold text-rose-400 uppercase tracking-wider">Embedded IoT</span>
+                        <h4 class="text-lg font-bold text-white mt-1">IoT Smart Grid & Metering System</h4>
+                        <p class="text-xs text-slate-400 mt-2">ESP32 Firmware & Cloud Interfacing</p>
+                    </div>
+                </div>
+
+                <!-- Project Card 5: Factory Safety Audit -->
+                <div class="proj-item power bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden group hover:border-indigo-500/60 transition duration-300 shadow-xl">
+                    <div class="relative h-48 bg-slate-800 overflow-hidden">
+                        <img src="https://i.ibb.co.com/tTLms3HH/IMG-20251127-204028772-HDR.jpg" onerror="this.onerror=null; this.src='https://placehold.co/600x400/082f49/6366f1?text=Technical+Audit';" alt="Technical Audit" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <div class="absolute inset-0 bg-slate-950/75 opacity-0 group-hover:opacity-100 flex items-center justify-center transition gap-3">
+                            <button onclick="openProjectDetails('Nirapon / RSC Electrical Safety Audit', 'Compliance Work', 'Thermal Imager, Earth Tester', 'গার্মেন্টস কারখানার হাই-ভোল্টেজ মেগা টেস্ট, থার্মোগ্রাফি রিডিং এবং সেফটি সার্টিফিকেট তৈরির সমন্বিত অডিট সার্ভিস।')" class="px-4 py-2 bg-indigo-500 text-white text-xs font-bold rounded-lg flex items-center gap-2">
+                                <i class="fa-solid fa-circle-info"></i> বিস্তারিত দেখুন
+                            </button>
+                        </div>
+                    </div>
+                    <div class="p-5">
+                        <span class="text-[10px] font-mono font-bold text-indigo-400 uppercase tracking-wider">Compliance Work</span>
+                        <h4 class="text-lg font-bold text-white mt-1">RSC/Nirapon Electrical Audit</h4>
+                        <p class="text-xs text-slate-400 mt-2">Thermal Inspection & Earth Testing</p>
+                    </div>
+                </div>
+
+                <!-- Project Card 6: Industrial VFD Speed Drive -->
+                <div class="proj-item automation bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden group hover:border-sky-500/60 transition duration-300 shadow-xl">
+                    <div class="relative h-48 bg-slate-800 overflow-hidden">
+                        <img src="https://i.ibb.co.com/Y4J1w2XC/IMG-4199.jpg" onerror="this.onerror=null; this.src='https://placehold.co/600x400/082f49/0284c7?text=VFD+Motor+Control';" alt="VFD Control" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <div class="absolute inset-0 bg-slate-950/75 opacity-0 group-hover:opacity-100 flex items-center justify-center transition gap-3">
+                            <button onclick="openProjectDetails('MCC & Multi-VFD Motor Drive Panel', 'Automation Work', 'Danfoss VFD, MCC Panel, Modbus', 'ভারী শিল্পের মেকানিকাল মোটরের গতি নিয়ন্ত্রণের জন্য অ্যাডভান্সড ভিএফডি প্যানেল অ্যাসেম্বলি এবং ওভারলোড ইলেকট্রনিক সেফটি।')" class="px-4 py-2 bg-sky-500 text-slate-950 text-xs font-bold rounded-lg flex items-center gap-2">
+                                <i class="fa-solid fa-circle-info"></i> বিস্তারিত দেখুন
+                            </button>
+                        </div>
+                    </div>
+                    <div class="p-5">
+                        <span class="text-[10px] font-mono font-bold text-sky-400 uppercase tracking-wider">Automation Work</span>
+                        <h4 class="text-lg font-bold text-white mt-1">Multi-VFD Motor Speed Control Panel</h4>
+                        <p class="text-xs text-slate-400 mt-2">VFD Tuning & Closed Loop Logic</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience & Professional Memberships Section -->
+    <section id="experience" class="py-20 bg-slate-900/40 border-y border-slate-800/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+                
+                <!-- Timeline: Work Experience -->
+                <div class="lg:col-span-7 space-y-8">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-amber-500/10 text-amber-400 flex items-center justify-center text-lg font-bold">
+                            <i class="fa-solid fa-briefcase"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-white" data-i18n="exp_heading">কাজের অভিজ্ঞতা ও পজিশন</h3>
+                    </div>
+
+                    <div class="relative border-l-2 border-slate-800 pl-6 ml-3 space-y-8">
+                        
+                        <!-- Main Designation Node -->
+                        <div class="relative group">
+                            <div class="absolute -left-[31px] top-1.5 w-4 h-4 rounded-full bg-amber-400 border-4 border-slate-950"></div>
+                            <span class="text-xs font-mono font-bold text-amber-400">Managing Director | 15+ Years Experience</span>
+                            <h4 class="text-xl font-extrabold text-white mt-1">AdvanTEK Engineering Ltd.</h4>
+                            <p class="text-xs text-slate-400 mt-1 mb-4">House:14, Road:08, Sector: 06, Uttara, Dhaka-1230</p>
+                            
+                            <!-- 10 Detailed Key Responsibilities List -->
+                            <div class="bg-slate-900 border border-slate-800/80 p-5 rounded-2xl space-y-2.5 text-xs text-slate-300">
+                                <span class="font-bold text-cyan-400 uppercase tracking-wider block mb-2 text-[11px]">প্রধান দায়িত্বসমূহ (Key Responsibilities):</span>
+                                <p class="flex items-start gap-2"><i class="fa-solid fa-circle-check text-emerald-400 mt-0.5"></i> <span>প্রতিষ্ঠানের সার্বিক ব্যবস্থাপনা, প্রশাসনিক কার্যক্রম ও ব্যবসায়িক পরিকল্পনা পরিচালনা করা।</span></p>
+                                <p class="flex items-start gap-2"><i class="fa-solid fa-circle-check text-emerald-400 mt-0.5"></i> <span>প্রতিষ্ঠানের Vision, Mission ও Business Strategy নির্ধারণ এবং বাস্তবায়ন করা।</span></p>
+                                <p class="flex items-start gap-2"><i class="fa-solid fa-circle-check text-emerald-400 mt-0.5"></i> <span>নতুন Training, Engineering Service ও Professional Course পরিকল্পনা ও উন্নয়ন করা।</span></p>
+                                <p class="flex items-start gap-2"><i class="fa-solid fa-circle-check text-emerald-400 mt-0.5"></i> <span>গুরুত্বপূর্ণ Client, Corporate Partner ও Institutional Stakeholder-দের সঙ্গে ব্যবসায়িক সম্পর্ক বজায় রাখা।</span></p>
+                                <p class="flex items-start gap-2"><i class="fa-solid fa-circle-check text-emerald-400 mt-0.5"></i> <span>প্রতিষ্ঠানের Sales, Marketing, Finance ও Operations কার্যক্রম পর্যবেক্ষণ ও নিয়ন্ত্রণ করা।</span></p>
+                                <p class="flex items-start gap-2"><i class="fa-solid fa-circle-check text-emerald-400 mt-0.5"></i> <span>দক্ষ জনবল নিয়োগ, টিম পরিচালনা এবং কর্মীদের Performance & Productivity উন্নয়ন নিশ্চিত করা।</span></p>
+                                <p class="flex items-start gap-2"><i class="fa-solid fa-circle-check text-emerald-400 mt-0.5"></i> <span>প্রতিষ্ঠানের Revenue, Budget, Cost Control ও Financial Growth পরিকল্পনা করা।</span></p>
+                                <p class="flex items-start gap-2"><i class="fa-solid fa-circle-check text-emerald-400 mt-0.5"></i> <span>নতুন ব্যবসায়িক সুযোগ, মার্কেট ট্রেন্ড ও সম্ভাব্য Business Expansion চিহ্নিত করা।</span></p>
+                                <p class="flex items-start gap-2"><i class="fa-solid fa-circle-check text-emerald-400 mt-0.5"></i> <span>প্রতিষ্ঠানের Quality, Professional Standards ও Customer Satisfaction নিশ্চিত করা।</span></p>
+                                <p class="flex items-start gap-2"><i class="fa-solid fa-circle-check text-emerald-400 mt-0.5"></i> <span>প্রতিষ্ঠানের সকল গুরুত্বপূর্ণ সিদ্ধান্ত গ্রহণ এবং Business Growth নিশ্চিত করা।</span></p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Right Side: Certifications & Professional Memberships -->
+                <div class="lg:col-span-5 space-y-8">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-cyan-500/10 text-cyan-400 flex items-center justify-center text-lg font-bold">
+                            <i class="fa-solid fa-award"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-white">মেম্বারশিপ ও সার্টিফিকেশন</h3>
+                    </div>
+
+                    <div class="space-y-4">
+                        <!-- Membership 1 -->
+                        <div class="bg-slate-900 border border-slate-800 p-4 rounded-2xl flex items-center gap-4 hover:border-cyan-500/50 transition">
+                            <div class="w-12 h-12 rounded-xl bg-cyan-500/10 text-cyan-400 flex items-center justify-center text-xl font-bold shrink-0">
+                                <i class="fa-solid fa-building"></i>
+                            </div>
+                            <div>
+                                <span class="text-[10px] font-mono text-cyan-400 uppercase font-bold">Corporate Executive</span>
+                                <h4 class="text-base font-bold text-white">AdvanTEK Engineering Ltd.</h4>
+                                <p class="text-xs text-slate-400">ম্যানেজিং ডিরেক্টর ও লিড টেকনিক্যাল ডিরেক্টর</p>
+                            </div>
+                        </div>
+
+                        <!-- Membership 2 -->
+                        <div class="bg-slate-900 border border-slate-800 p-4 rounded-2xl flex items-center gap-4 hover:border-emerald-500/50 transition">
+                            <div class="w-12 h-12 rounded-xl bg-emerald-500/10 text-emerald-400 flex items-center justify-center text-xl font-bold shrink-0">
+                                <i class="fa-solid fa-network-wired"></i>
+                            </div>
+                            <div>
+                                <span class="text-[10px] font-mono text-emerald-400 uppercase font-bold">Professional Member</span>
+                                <h4 class="text-base font-bold text-white">NEDL</h4>
+                                <p class="text-xs text-slate-400">জাতীয় ইলেকট্রিক্যাল ও ডিজিটাল লিডারশিপ নেটওয়ার্ক</p>
+                            </div>
+                        </div>
+
+                        <!-- Membership 3 -->
+                        <div class="bg-slate-900 border border-slate-800 p-4 rounded-2xl flex items-center gap-4 hover:border-amber-500/50 transition">
+                            <div class="w-12 h-12 rounded-xl bg-amber-500/10 text-amber-400 flex items-center justify-center text-xl font-bold shrink-0">
+                                <i class="fa-solid fa-kaaba"></i>
+                            </div>
+                            <div>
+                                <span class="text-[10px] font-mono text-amber-400 uppercase font-bold">Associate Director</span>
+                                <h4 class="text-base font-bold text-white">Guardian Hajj & Umrah</h4>
+                                <p class="text-xs text-slate-400">পেশাদার গ্রাহকসেবা ও প্রশাসনিক মেম্বারশিপ</p>
+                            </div>
+                        </div>
+
+                        <!-- Membership 4 -->
+                        <div class="bg-slate-900 border border-slate-800 p-4 rounded-2xl flex items-center gap-4 hover:border-indigo-500/50 transition">
+                            <div class="w-12 h-12 rounded-xl bg-indigo-500/10 text-indigo-400 flex items-center justify-center text-xl font-bold shrink-0">
+                                <i class="fa-solid fa-laptop-code"></i>
+                            </div>
+                            <div>
+                                <span class="text-[10px] font-mono text-indigo-400 uppercase font-bold">Tech Advisory</span>
+                                <h4 class="text-base font-bold text-white">Tech & Solve</h4>
+                                <p class="text-xs text-slate-400">প্রযুক্তিগত সমাধান ও কনসালটেন্সি সার্ভিস</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Location Section -->
+    <section id="contact" class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 data-i18n="contact_title" class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">যোগাযোগের ঠিকানা (Get in Touch)</h2>
+                <p class="text-slate-400 text-sm mt-3">নতুন প্রজেক্ট, করপোরেট সলিউশন বা অ্যাডভান্সড ট্রেনিং সম্পর্কিত যেকোনো তথ্যের জন্য ইনবক্স করুন</p>
+                <div class="w-24 h-1 bg-gradient-to-r from-eng-500 via-amber-400 to-emerald-400 mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+                
+                <!-- Left: Contact Details & Office Info -->
+                <div class="lg:col-span-5 space-y-4">
+                    
+                    <!-- Phone Contact Card -->
+                    <div class="bg-slate-900 border border-slate-800 p-5 rounded-2xl flex items-center gap-4 hover:border-emerald-500/50 transition">
+                        <div class="w-12 h-12 rounded-xl bg-emerald-500/10 text-emerald-400 flex items-center justify-center text-xl shrink-0">
+                            <i class="fa-solid fa-phone font-bold"></i>
+                        </div>
+                        <div>
+                            <span class="text-[11px] text-slate-400 font-medium">মোবাইল ও হোয়াটসঅ্যাপ:</span>
+                            <h4 class="text-base font-bold text-white font-mono">+880 1325-180531</h4>
+                            <a href="https://wa.me/8801325180531" target="_blank" class="text-xs text-emerald-400 hover:underline">হোয়াটসঅ্যাপে মেসেজ দিন &rarr;</a>
+                        </div>
+                    </div>
+
+                    <!-- Email Contact Card -->
+                    <div class="bg-slate-900 border border-slate-800 p-5 rounded-2xl flex items-center gap-4 hover:border-cyan-500/50 transition">
+                        <div class="w-12 h-12 rounded-xl bg-cyan-500/10 text-cyan-400 flex items-center justify-center text-xl shrink-0">
+                            <i class="fa-solid fa-envelope"></i>
+                        </div>
+                        <div>
+                            <span class="text-[11px] text-slate-400 font-medium">অফিশিয়াল ইমেইল:</span>
+                            <h4 class="text-base font-bold text-white font-mono">advantekbd@gmail.com</h4>
+                        </div>
+                    </div>
+
+                    <!-- Location Contact Card -->
+                    <div class="bg-slate-900 border border-slate-800 p-5 rounded-2xl flex items-center gap-4 hover:border-amber-500/50 transition">
+                        <div class="w-12 h-12 rounded-xl bg-amber-500/10 text-amber-400 flex items-center justify-center text-xl shrink-0">
+                            <i class="fa-solid fa-location-dot"></i>
+                        </div>
+                        <div>
+                            <span class="text-[11px] text-slate-400 font-medium">অফিস ঠিকানা:</span>
+                            <h4 class="text-sm font-bold text-white leading-snug">House: 14, Road: 08, Sector: 06,<br>Uttara, Dhaka-1230, Bangladesh</h4>
+                        </div>
+                    </div>
+
+                    <!-- Corporate Social Networks -->
+                    <div class="bg-slate-900 border border-slate-800 p-5 rounded-2xl space-y-3">
+                        <span class="text-xs font-bold text-slate-400 uppercase tracking-wider block">সোশ্যাল মিডিয়া প্রোফাইল:</span>
+                        <div class="flex gap-3">
+                            <a href="https://www.linkedin.com/company/advantek-bd/posts/?feedView=all" target="_blank" class="flex-1 py-2.5 rounded-xl bg-slate-950 border border-slate-800 hover:border-cyan-500 text-slate-300 hover:text-cyan-400 text-xs font-bold flex items-center justify-center gap-2 transition">
+                                <i class="fa-brands fa-linkedin-in text-cyan-400"></i> LinkedIn
+                            </a>
+                            <a href="https://www.facebook.com/sohel.rana.choudhury" target="_blank" class="flex-1 py-2.5 rounded-xl bg-slate-950 border border-slate-800 hover:border-blue-500 text-slate-300 hover:text-blue-400 text-xs font-bold flex items-center justify-center gap-2 transition">
+                                <i class="fa-brands fa-facebook-f text-blue-400"></i> Facebook
+                            </a>
+                            <a href="https://www.youtube.com/@advantekbd" target="_blank" class="flex-1 py-2.5 rounded-xl bg-slate-950 border border-slate-800 hover:border-red-500 text-slate-300 hover:text-red-400 text-xs font-bold flex items-center justify-center gap-2 transition">
+                                <i class="fa-brands fa-youtube text-red-500"></i> YouTube
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Right: Interactive Contact Form -->
+                <div class="lg:col-span-7 bg-slate-900 border border-slate-800 p-6 sm:p-8 rounded-3xl shadow-xl">
+                    <form onsubmit="handleContactSubmit(event)" class="space-y-4">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-300 mb-1">আপনার নাম *</label>
+                                <input type="text" required placeholder="নাম লিখুন" class="w-full bg-slate-800/80 border border-slate-700 focus:border-cyan-400 rounded-xl px-4 py-3 text-white outline-none text-sm">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-300 mb-1">মোবাইল নম্বর / ইমেইল *</label>
+                                <input type="text" required placeholder="017XXXXXXXX / email@domain.com" class="w-full bg-slate-800/80 border border-slate-700 focus:border-cyan-400 rounded-xl px-4 py-3 text-white outline-none text-sm">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-300 mb-1">প্রজেক্ট বিষয় (Subject)</label>
+                            <input type="text" placeholder="যেমন: PLC অটোমেশন প্রজেক্ট / সোলার ইনস্টলেশন" class="w-full bg-slate-800/80 border border-slate-700 focus:border-cyan-400 rounded-xl px-4 py-3 text-white outline-none text-sm">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-300 mb-1">বার্তা বা প্রজেক্ট বিবরণ *</label>
+                            <textarea rows="4" required placeholder="আপনার প্রয়োজনীয় প্রজেক্টের বিস্তারিত বিবরণ লিখুন..." class="w-full bg-slate-800/80 border border-slate-700 focus:border-cyan-400 rounded-xl px-4 py-3 text-white outline-none text-sm"></textarea>
+                        </div>
+                        <button type="submit" class="w-full py-3.5 rounded-xl font-bold text-white bg-gradient-to-r from-eng-600 via-cyan-600 to-emerald-600 hover:opacity-95 shadow-lg shadow-cyan-500/20 transition flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-paper-plane"></i>
+                            <span>মেসেজ পাঠান</span>
+                        </button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="py-10 bg-slate-950 border-t border-slate-900 text-center text-xs text-slate-500">
+        <div class="max-w-7xl mx-auto px-4 space-y-4">
+            <div class="flex justify-center items-center gap-3">
+                <img src="https://i.ibb.co.com/kFzpD5F/AdvanTEK-Logo-01.png" alt="AdvanTEK Logo" class="h-8 w-auto">
+                <span class="text-slate-400 font-bold">AdvanTEK Engineering Ltd.</span>
+            </div>
+            <p>© 2026 Engr. Md. Sohel Rana. All Rights Reserved. Engineered with Excellence & Precision.</p>
+        </div>
+    </footer>
+
+    <!-- Interactive Project Cost Estimator Modal -->
+    <div id="quoteModal" class="fixed inset-0 z-50 bg-slate-950/85 backdrop-blur-md hidden flex items-center justify-center p-4 overflow-y-auto">
+        <div class="bg-slate-900 border border-slate-800 rounded-3xl max-w-lg w-full p-6 sm:p-8 relative shadow-2xl my-8">
+            <button onclick="closeQuoteModal()" class="absolute top-4 right-4 w-10 h-10 rounded-full bg-slate-800 text-slate-300 hover:text-white flex items-center justify-center">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+
+            <div class="flex items-center gap-3 mb-6">
+                <div class="w-12 h-12 rounded-2xl bg-gradient-to-tr from-amber-500 to-yellow-400 flex items-center justify-center text-slate-950 text-xl font-black shadow-lg">
+                    <i class="fa-solid fa-calculator"></i>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold text-white">Project Cost Estimator</h3>
+                    <p class="text-xs text-slate-400">প্রাথমিক প্রজেক্ট খরচ এস্টিমেশন ক্যালকুলেটর</p>
+                </div>
+            </div>
+
+            <form onsubmit="handleQuoteSubmit(event)" class="space-y-4">
+                <div>
+                    <label class="block text-xs font-semibold text-slate-300 uppercase mb-2">প্রজেক্ট / সার্ভিস ক্যাটাগরি বেছে নিন *</label>
+                    <select id="quoteCategory" onchange="calculateEstimatedCost()" required class="w-full bg-slate-800 border border-slate-700 text-white rounded-xl px-4 py-3 outline-none text-sm">
+                        <option value="plc">🤖 Industrial Automation (PLC, VFD, HMI) (Est: ৳15,000 - ৳80,000)</option>
+                        <option value="solar">☀️ Solar PV System Design (On-Grid / Off-Grid) (Est: ৳10,000 - ৳50,000)</option>
+                        <option value="substation">⚡ Substation & SLD Calculation (Est: ৳12,000 - ৳60,000)</option>
+                        <option value="pcb">🔌 Custom Circuit & PCB Layout Design (Est: ৳5,000 - ৳25,000)</option>
+                        <option value="iot">📡 Arduino/ESP32 Firmware & IoT Prototyping (Est: ৳6,000 - ৳30,000)</option>
+                        <option value="audit">📋 Nirapon/RSC Electrical Audit (Est: ৳20,000 - ৳1,000,000+)</option>
+                    </select>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-300 uppercase mb-2">আনুমানিক বাজেট (BDT)</label>
+                        <input type="text" id="estimatedCostDisplay" readonly value="৳15,000 - ৳80,000" class="w-full bg-slate-950 border border-amber-500/40 text-amber-400 font-mono font-bold rounded-xl px-4 py-3 outline-none text-sm">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-300 uppercase mb-2">আপনার মোবাইল নম্বর *</label>
+                        <input type="tel" required placeholder="017XXXXXXXX" class="w-full bg-slate-800 border border-slate-700 text-white rounded-xl px-4 py-3 outline-none text-sm">
+                    </div>
+                </div>
+
+                <div class="p-3 bg-slate-950 rounded-xl border border-slate-800 flex justify-between items-center text-xs">
+                    <span class="text-slate-300">অ্যাডভান্স পেমেন্ট (bKash/Nagad):</span>
+                    <span class="text-emerald-400 font-mono font-bold">01325-180531</span>
+                </div>
+
+                <button type="submit" class="w-full py-3.5 rounded-xl font-bold text-slate-950 bg-gradient-to-r from-amber-400 via-yellow-400 to-amber-500 hover:opacity-95 shadow-lg transition flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-paper-plane"></i>
+                    <span>কোটেশন রিকোয়েস্ট জমা দিন</span>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Project Details Modal -->
+    <div id="projectModal" class="fixed inset-0 z-50 bg-slate-950/85 backdrop-blur-md hidden flex items-center justify-center p-4">
+        <div class="bg-slate-900 border border-slate-800 rounded-3xl max-w-xl w-full p-6 sm:p-8 relative shadow-2xl">
+            <button onclick="closeProjectModal()" class="absolute top-4 right-4 w-10 h-10 rounded-full bg-slate-800 text-white flex items-center justify-center">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+            
+            <span id="projModalCat" class="text-xs font-mono font-bold text-amber-400 uppercase tracking-wider">Category</span>
+            <h3 id="projModalTitle" class="text-2xl font-bold text-white mt-1 mb-3">Project Title</h3>
+            
+            <div class="bg-slate-950 border border-slate-800 p-4 rounded-xl mb-4">
+                <span class="text-xs font-bold text-slate-400 uppercase">ব্যবহৃত টেকনোলজি ও টুলস:</span>
+                <p id="projModalTech" class="text-sm font-mono text-cyan-300 mt-1">Tech Stack</p>
+            </div>
+
+            <p id="projModalDesc" class="text-slate-300 text-sm leading-relaxed mb-6">Detailed Description</p>
+
+            <button onclick="closeProjectModal()" class="w-full py-3 rounded-xl bg-slate-800 hover:bg-slate-700 text-white font-bold text-xs transition">
+                বন্ধ করুন
+            </button>
+        </div>
+    </div>
+
+    <!-- Toast Notification Overlay -->
+    <div id="toastNotification" class="fixed bottom-6 right-6 z-50 bg-gradient-to-r from-eng-600 to-cyan-600 text-white px-5 py-3.5 rounded-2xl shadow-2xl flex items-center gap-3 transform translate-y-20 opacity-0 transition-all duration-300 pointer-events-none">
+        <i class="fa-solid fa-circle-check text-xl text-emerald-300"></i>
+        <span id="toastMessage" class="font-semibold text-sm"></span>
+    </div>
+
+    <script>
+        // Dictionary for Language Translation
+        const translations = {
+            bn: {
+                nav_home: "হোম",
+                nav_about: "পরিচিতি",
+                nav_services: "সার্ভিসসমূহ",
+                nav_skills: "টেক স্কিলস",
+                nav_projects: "প্রজেক্টস",
+                nav_experience: "অভিজ্ঞতা",
+                nav_contact: "যোগাযোগ",
+                nav_quote: "কোটেশন ক্যালকুলেটর",
+                hero_status: "Managing Director | AdvanTEK Engineering Ltd.",
+                hero_name: "Engr. Md. Sohel Rana",
+                hero_role_label: "বিশেষজ্ঞতা:",
+                hero_bio: "১৫+ বছরেরও বেশি অভিজ্ঞতাসম্পন্ন ইলেকট্রিক্যাল ও ইলেকট্রনিক্স ইঞ্জিনিয়ার। ইন্ডাস্ট্রিয়াল অটোমেশন (PLC, VFD, SCADA), পাওয়ার সিস্টেম ডিজাইন, সোলার এনার্জি সিস্টেম, এমবেডেড IoT এবং ইন্ডাস্ট্রিয়াল সেফটি অডিট (Nirapon/RSC/ACCORD) বাস্তবায়নে নিবেদিতপ্রাণ।",
+                hero_btn_services: "সার্ভিসসমূহ দেখুন",
+                hero_btn_estimate: "প্রজেক্ট বাজেট জানুন",
+                hero_btn_contact: "যোগাযোগ করুন",
+                about_title: "ক্যারিয়ার সামারি ও প্রাতিষ্ঠানিক ভিশন",
+                about_desc: "বাংলাদেশ প্রকৌশল জগতে AdvanTEK Engineering Ltd.-এর ব্যবস্থাপনা পরিচালক হিসেবে আমি সর্বোচ্চ মানসম্পন্ন ইন্ডাস্ট্রিয়াল অটোমেশন, ইলেকট্রিক্যাল সাবস্টেশন ডিজাইন, স্মার্ট গ্রিড ও সোলার সলিউশন এবং ইন্ডাস্ট্রিয়াল সেফটি প্রটোকল (Nirapon/RSC/ACCORD) নিশ্চিতে কাজ করছি।",
+                services_title: "প্রদেয় প্রকৌশল ও অটোমেশন সার্ভিসসমূহ",
+                skills_title: "প্রকৌশলগত দক্ষতাসমূহ (Technical Core Skills)",
+                projects_title: "সফল ইঞ্জিনিয়ারিং প্রজেক্ট পোর্টফোলিও",
+                exp_heading: "কাজের অভিজ্ঞতা ও পজিশন",
+                contact_title: "যোগাযোগের ঠিকানা (Get in Touch)"
+            },
+            en: {
+                nav_home: "Home",
+                nav_about: "About",
+                nav_services: "Services",
+                nav_skills: "Skills",
+                nav_projects: "Projects",
+                nav_experience: "Experience",
+                nav_contact: "Contact",
+                nav_quote: "Cost Estimator",
+                hero_status: "Managing Director | AdvanTEK Engineering Ltd.",
+                hero_name: "Engr. Md. Sohel Rana",
+                hero_role_label: "Specialist in:",
+                hero_bio: "An Electrical & Electronics Engineer with 15+ years of experience in Industrial Automation (PLC, VFD, SCADA), Power System Design, Solar PV, Embedded IoT, and Industrial Safety Audits (Nirapon/RSC/ACCORD).",
+                hero_btn_services: "View Services",
+                hero_btn_estimate: "Estimate Budget",
+                hero_btn_contact: "Contact Me",
+                about_title: "Career Summary & Corporate Vision",
+                about_desc: "As Managing Director of AdvanTEK Engineering Ltd., I lead the design and implementation of top-tier Industrial Automation, Electrical Substation layouts, Solar Energy systems, and Nirapon/RSC safety compliance.",
+                services_title: "Engineering & Automation Services Offered",
+                skills_title: "Technical Core Skills Matrix",
+                projects_title: "Featured Engineering Projects",
+                exp_heading: "Work Experience & Position",
+                contact_title: "Get in Touch"
+            }
+        };
+
+        let currentLang = 'bn';
+        const typewriterWords = {
+            bn: [
+                "Industrial Automation (PLC, VFD, SCADA)",
+                "Power System & Substation Design",
+                "Solar PV System (Grid & Off-Grid)",
+                "Embedded Systems & IoT Prototyping",
+                "Nirapon/RSC Safety Audit Specialist"
+            ],
+            en: [
+                "Industrial Automation (PLC, VFD, SCADA)",
+                "Power System & Substation Design",
+                "Solar PV System (Grid & Off-Grid)",
+                "Embedded Systems & IoT Prototyping",
+                "Nirapon/RSC Safety Audit Specialist"
+            ]
+        };
+
+        // Language Toggle Function
+        function toggleLanguage() {
+            currentLang = currentLang === 'bn' ? 'en' : 'bn';
+            document.getElementById('currentLangLabel').innerText = currentLang.toUpperCase();
+            
+            const i18nElements = document.querySelectorAll('[data-i18n]');
+            i18nElements.forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (translations[currentLang] && translations[currentLang][key]) {
+                    el.innerHTML = translations[currentLang][key];
+                }
+            });
+
+            wordIndex = 0;
+            charIndex = 0;
+            isDeleting = false;
+        }
+
+        // Hero Image Slider Controller Logic
+        let currentSlideIndex = 0;
+        const slides = document.querySelectorAll('.hero-slide');
+        const dotsContainer = document.getElementById('sliderDots');
+
+        // Create Pagination Dots dynamically
+        slides.forEach((_, idx) => {
+            const dot = document.createElement('button');
+            dot.className = `w-2.5 h-2.5 rounded-full transition ${idx === 0 ? 'bg-cyan-400 w-6' : 'bg-slate-700'}`;
+            dot.onclick = () => goToSlide(idx);
+            dotsContainer.appendChild(dot);
+        });
+
+        function updateDots() {
+            const dots = dotsContainer.children;
+            Array.from(dots).forEach((dot, idx) => {
+                if (idx === currentSlideIndex) {
+                    dot.className = 'w-6 h-2.5 rounded-full bg-cyan-400 transition';
+                } else {
+                    dot.className = 'w-2.5 h-2.5 rounded-full bg-slate-700 transition';
+                }
+            });
+        }
+
+        function showSlide(index) {
+            slides.forEach((slide, idx) => {
+                if (idx === index) {
+                    slide.classList.add('active');
+                } else {
+                    slide.classList.remove('active');
+                }
+            });
+            updateDots();
+        }
+
+        function nextSlide() {
+            currentSlideIndex = (currentSlideIndex + 1) % slides.length;
+            showSlide(currentSlideIndex);
+        }
+
+        function prevSlide() {
+            currentSlideIndex = (currentSlideIndex - 1 + slides.length) % slides.length;
+            showSlide(currentSlideIndex);
+        }
+
+        function goToSlide(index) {
+            currentSlideIndex = index;
+            showSlide(currentSlideIndex);
+        }
+
+        // Auto play slider every 4.5 seconds
+        let sliderInterval = setInterval(nextSlide, 4500);
+
+        // Touch Swipe logic for mobile slider
+        let touchStartX = 0;
+        let touchEndX = 0;
+        const sliderContainer = document.getElementById('sliderContainer');
+
+        sliderContainer.addEventListener('touchstart', e => {
+            touchStartX = e.changedTouches[0].screenX;
+        });
+
+        sliderContainer.addEventListener('touchend', e => {
+            touchEndX = e.changedTouches[0].screenX;
+            if (touchStartX - touchEndX > 40) nextSlide();
+            if (touchEndX - touchStartX > 40) prevSlide();
+        });
+
+        // Modals Controller
+        function openQuoteModal() {
+            document.getElementById('quoteModal').classList.remove('hidden');
+        }
+
+        function closeQuoteModal() {
+            document.getElementById('quoteModal').classList.add('hidden');
+        }
+
+        function calculateEstimatedCost() {
+            const cat = document.getElementById('quoteCategory').value;
+            const display = document.getElementById('estimatedCostDisplay');
+
+            if (cat === 'plc') display.value = '৳15,000 - ৳80,000';
+            else if (cat === 'solar') display.value = '৳10,000 - ৳50,000';
+            else if (cat === 'substation') display.value = '৳12,000 - ৳60,000';
+            else if (cat === 'pcb') display.value = '৳5,000 - ৳25,000';
+            else if (cat === 'iot') display.value = '৳6,000 - ৳30,000';
+            else if (cat === 'audit') display.value = '৳20,000 - ৳1,000,000+';
+        }
+
+        function handleQuoteSubmit(e) {
+            e.preventDefault();
+            closeQuoteModal();
+            showToast('আপনার কোটেশন রিকোয়েস্ট জমা দেওয়া হয়েছে! খুব দ্রুত যোগাযোগ করা হবে।');
+        }
+
+        function openProjectDetails(title, category, tech, desc) {
+            document.getElementById('projModalTitle').innerText = title;
+            document.getElementById('projModalCat').innerText = category;
+            document.getElementById('projModalTech').innerText = tech;
+            document.getElementById('projModalDesc').innerText = desc;
+            document.getElementById('projectModal').classList.remove('hidden');
+        }
+
+        function closeProjectModal() {
+            document.getElementById('projectModal').classList.add('hidden');
+        }
+
+        function filterProjects(category) {
+            const items = document.querySelectorAll('.proj-item');
+            const btns = document.querySelectorAll('.proj-filter-btn');
+
+            btns.forEach(btn => {
+                btn.className = 'proj-filter-btn px-4 py-2 rounded-xl text-xs font-bold bg-slate-900 border border-slate-800 text-slate-300 hover:text-cyan-400 transition';
+            });
+            event.target.className = 'proj-filter-btn active px-4 py-2 rounded-xl text-xs font-bold bg-cyan-500 text-slate-950 transition';
+
+            items.forEach(item => {
+                if (category === 'all' || item.classList.contains(category)) {
+                    item.style.display = 'block';
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        }
+
+        function showToast(msg) {
+            const toast = document.getElementById('toastNotification');
+            const toastMsg = document.getElementById('toastMessage');
+            toastMsg.innerText = msg;
+            toast.classList.remove('translate-y-20', 'opacity-0', 'pointer-events-none');
+            setTimeout(() => {
+                toast.classList.add('translate-y-20', 'opacity-0', 'pointer-events-none');
+            }, 4000);
+        }
+
+        function handleContactSubmit(e) {
+            e.preventDefault();
+            showToast('আপনার মেসেজ সফলভাবে পাঠানো হয়েছে। ধন্যবাদ!');
+            e.target.reset();
+        }
+
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        
+        function toggleMobileMenu() {
+            mobileMenu.classList.toggle('hidden');
+        }
+        mobileMenuBtn.addEventListener('click', toggleMobileMenu);
+
+        // Typewriter Effect Logic
+        let wordIndex = 0;
+        let charIndex = 0;
+        let isDeleting = false;
+
+        function typeEffect() {
+            const currentWords = typewriterWords[currentLang];
+            const currentWord = currentWords[wordIndex % currentWords.length];
+            const typewriterEl = document.getElementById('typewriter');
+
+            if (!typewriterEl) return;
+
+            if (isDeleting) {
+                typewriterEl.textContent = currentWord.substring(0, charIndex - 1);
+                charIndex--;
+            } else {
+                typewriterEl.textContent = currentWord.substring(0, charIndex + 1);
+                charIndex++;
+            }
+
+            if (!isDeleting && charIndex === currentWord.length) {
+                isDeleting = true;
+                setTimeout(typeEffect, 1800);
+            } else if (isDeleting && charIndex === 0) {
+                isDeleting = false;
+                wordIndex++;
+                setTimeout(typeEffect, 400);
+            } else {
+                setTimeout(typeEffect, isDeleting ? 35 : 70);
+            }
+        }
+
+        window.onload = function() {
+            typeEffect();
+        };
+    </script>
+</body>
+</html>
